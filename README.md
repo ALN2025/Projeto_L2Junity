@@ -18,6 +18,7 @@ Servidor privado completo com painel gráfico L2J Unity, Login Server, Game Serv
 | **MySQL 5.5.21 — Windows** | Banco de dados recomendado | [Baixar MySQL](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/mysql-5.5.21-winx64.zip) |
 | **WinRAR — 64 bits** | Descompactador para `.rar` e `.zip` | [Baixar WinRAR](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/winrar-x64-601br.exe) |
 | **Eclipse Temurin JDK 25 — Windows** | Java 25 necessário para o painel, Login Server e Game Server | [Baixar JDK 25](https://adoptium.net/temurin/releases/?version=25&os=windows&architecture=x64&package=jdk) |
+| **L2.FileEdit** | Editor de arquivos `.txt`, `.xml`, `.ini`, configurações e arquivos do servidor | [Baixar L2.FileEdit](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/L2.FileEdit.rar) |
 
 Você também pode abrir a [página completa da release](https://github.com/ALN2025/Projeto_L2Junity/releases/latest) e baixar qualquer arquivo manualmente em **Assets**.
 
@@ -29,16 +30,17 @@ Você também pode abrir a [página completa da release](https://github.com/ALN2
 2. Instale o WinRAR pelo link acima para descompactar os arquivos `.rar` e `.zip`.
 3. Extraia `RevisaoL2JUNITY.zip` em uma pasta sem caracteres especiais.
 4. Extraia `navicate.rar` caso queira utilizar o Navicat para administrar o banco.
-5. Abra `RevisaoL2JUNITY\java.home.cfg`.
-6. Configure os caminhos:
+5. Extraia `L2.FileEdit.rar` para editar configurações, arquivos XML e textos do servidor.
+6. Abra `RevisaoL2JUNITY\java.home.cfg`.
+7. Configure os caminhos:
 
 ```ini
 panel=C:/Program Files/Eclipse Adoptium/jdk-25.0.5.10002-hotspot
 server=C:/Program Files/Eclipse Adoptium/jdk-25.0.5.10002-hotspot
 ```
 
-7. Abra `RevisaoL2JUNITY\start_unity.exe`.
-8. Clique em **LOGIN** e depois em **GAME**.
+8. Abra `RevisaoL2JUNITY\start_unity.exe`.
+9. Clique em **LOGIN** e depois em **GAME**.
 
 ## ▶️ Ligação pelo `.bat`
 
