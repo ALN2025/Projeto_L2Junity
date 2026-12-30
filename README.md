@@ -12,16 +12,20 @@ Servidor privado completo com painel gráfico L2J Unity, Login Server, Game Serv
 
 | Pacote | Conteúdo | Download direto |
 |---|---|---|
-| **L2J Unity — Revisão** | Painel, servidor, bibliotecas e SQL | [Baixar Revisão](https://github.com/ALN2025/Projeto_L2Junity/releases/latest/download/Revisao-L2JUNITY.zip) |
+| **L2J Unity — Revisão** | Painel, servidor, bibliotecas e SQL | [Baixar Revisão](https://github.com/ALN2025/Projeto_L2Junity/releases/latest/download/RevisaoL2JUNITY.zip) |
 | **Patch L2J Unity** | Arquivos oficiais do patch para o cliente | [Baixar Patch](https://github.com/ALN2025/Projeto_L2Junity/releases/latest/download/Patch-L2JUnity-V1.zip) |
+| **Navicat** | Ferramenta opcional para gerenciar o MySQL | [Baixar Navicat](https://github.com/ALN2025/Projeto_L2Junity/releases/latest/download/navicate.zip) |
+| **MySQL 5.5.21 — Windows** | Banco de dados recomendado | [Baixar MySQL](https://github.com/ALN2025/Projeto_L2Junity/releases/latest/download/mysql-5.5.21-win64.zip) |
 | **Java 25 — Windows** | Runtime necessário para iniciar o projeto | [Baixar Eclipse Temurin JDK 25](https://adoptium.net/temurin/releases/?version=25&os=windows&architecture=x64&package=jdk) |
 
-> **Atenção:** o projeto exige **Java 25**. Java 8, 17 ou 21 não inicia este servidor.
+Você também pode abrir a [página completa da release](https://github.com/ALN2025/Projeto_L2Junity/releases/latest) e baixar qualquer arquivo manualmente em **Assets**.
+
+> **Atenção:** os links diretos dependem da publicação dos nomes exatos dos arquivos nesta release. Se um link não abrir, use a página da release acima.
 
 ## 🚀 Instalação rápida no Windows
 
 1. Instale o Java 25 pelo link acima.
-2. Extraia `Revisao-L2JUnity.zip` em uma pasta sem caracteres especiais.
+2. Extraia `RevisaoL2JUNITY.zip` em uma pasta sem caracteres especiais.
 3. Abra `RevisaoL2JUNITY\java.home.cfg`.
 4. Configure os caminhos:
 
