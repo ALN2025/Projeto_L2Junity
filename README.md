@@ -126,8 +126,7 @@ core\tools\apache-ant-1.10.15\bin\ant.bat clean-classes jar
 Consulte também:
 
 - `COMO-LIGAR-SERVIDOR.txt`
-- `LEIA-ME.txt`
-- `MAPA-DESENVOLVIMENTO.txt`
+
 
 ---
 
