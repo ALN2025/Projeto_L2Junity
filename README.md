@@ -12,8 +12,8 @@ Servidor privado completo com painel gráfico L2J Unity, Login Server, Game Serv
 
 | Pacote | Conteúdo | Download direto |
 |---|---|---|
-| **L2J Unity — Revisão** | Painel, servidor, bibliotecas e SQL | [Baixar Revisão](https://raw.githubusercontent.com/ALN2025/Projeto_L2Junity/main/Revisao-L2JUnity.zip) |
-| **Patch L2J Unity** | Arquivos oficiais do patch para o cliente | [Baixar Patch](https://raw.githubusercontent.com/ALN2025/Projeto_L2Junity/main/Patch-L2JUnity-V1.zip) |
+| **L2J Unity — Revisão** | Painel, servidor, bibliotecas e SQL | [Baixar Revisão](https://github.com/ALN2025/Projeto_L2Junity/releases/latest/download/Revisao-L2JUNITY.zip) |
+| **Patch L2J Unity** | Arquivos oficiais do patch para o cliente | [Baixar Patch](https://github.com/ALN2025/Projeto_L2Junity/releases/latest/download/Patch-L2JUnity-V1.zip) |
 | **Java 25 — Windows** | Runtime necessário para iniciar o projeto | [Baixar Eclipse Temurin JDK 25](https://adoptium.net/temurin/releases/?version=25&os=windows&architecture=x64&package=jdk) |
 
 > **Atenção:** o projeto exige **Java 25**. Java 8, 17 ou 21 não inicia este servidor.
