@@ -17,6 +17,7 @@ Servidor privado completo com painel gráfico L2J Unity, Login Server, Game Serv
 | **Navicat** | Ferramenta opcional para gerenciar o MySQL | [Baixar Navicat](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/navicate.rar) |
 | **MySQL 5.5.21 — Windows** | Banco de dados recomendado | [Baixar MySQL](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/mysql-5.5.21-winx64.zip) |
 | **WinRAR — 64 bits** | Descompactador para `.rar` e `.zip` | [Baixar WinRAR](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/winrar-x64-601br.exe) |
+| **Eclipse Temurin JDK 25 — Windows** | Java 25 necessário para o painel, Login Server e Game Server | [Baixar JDK 25](https://adoptium.net/temurin/releases/?version=25&os=windows&architecture=x64&package=jdk) |
 
 Você também pode abrir a [página completa da release](https://github.com/ALN2025/Projeto_L2Junity/releases/latest) e baixar qualquer arquivo manualmente em **Assets**.
 
@@ -128,7 +129,8 @@ core\tools\apache-ant-1.10.15\bin\ant.bat clean-classes jar
 Consulte também:
 
 - `COMO-LIGAR-SERVIDOR.txt`
-
+- `LEIA-ME.txt`
+- `MAPA-DESENVOLVIMENTO.txt`
 
 ---
 
