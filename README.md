@@ -1,2 +1,136 @@
-# Projeto_L2Junity
-server interlude
+# L2J Unity
+
+![Java](https://img.shields.io/badge/Java-25-orange?style=for-the-badge&logo=openjdk&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Core](https://img.shields.io/badge/Core-aCis%20382-red?style=for-the-badge)
+![Database](https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Ant](https://img.shields.io/badge/Build-Apache%20Ant-A81C7D?style=for-the-badge&logo=apache&logoColor=white)
+
+Servidor privado completo com painel gráfico L2J Unity, Login Server, Game Server e patch oficial para o cliente.
+
+## 📦 Downloads
+
+| Pacote | Conteúdo | Download direto |
+|---|---|---|
+| **L2J Unity — Revisão** | Painel, servidor, bibliotecas e SQL | [Baixar Revisão](https://raw.githubusercontent.com/ALN2025/Projeto_L2Junity/main/Revisao-L2JUnity.zip) |
+| **Patch L2J Unity** | Arquivos oficiais do patch para o cliente | [Baixar Patch](https://raw.githubusercontent.com/ALN2025/Projeto_L2Junity/main/Patch-L2JUnity-V1.zip) |
+| **Java 25 — Windows** | Runtime necessário para iniciar o projeto | [Baixar Eclipse Temurin JDK 25](https://adoptium.net/temurin/releases/?version=25&os=windows&architecture=x64&package=jdk) |
+
+> **Atenção:** o projeto exige **Java 25**. Java 8, 17 ou 21 não inicia este servidor.
+
+## 🚀 Instalação rápida no Windows
+
+1. Instale o Java 25 pelo link acima.
+2. Extraia `Revisao-L2JUnity.zip` em uma pasta sem caracteres especiais.
+3. Abra `RevisaoL2JUNITY\java.home.cfg`.
+4. Configure os caminhos:
+
+```ini
+panel=C:/Program Files/Eclipse Adoptium/jdk-25.0.5.10002-hotspot
+server=C:/Program Files/Eclipse Adoptium/jdk-25.0.5.10002-hotspot
+```
+
+5. Abra `RevisaoL2JUNITY\start_unity.exe`.
+6. Clique em **LOGIN** e depois em **GAME**.
+
+## ▶️ Ligação pelo `.bat`
+
+Antes de iniciar, confira o caminho do Java em `RevisaoL2JUNITY\java.home.cfg`.
+
+Execute nesta ordem:
+
+```bat
+RevisaoL2JUNITY\loginserver\startLoginServer.bat
+RevisaoL2JUNITY\gameserver\startGameServer.bat
+```
+
+Ordem obrigatória:
+
+```text
+Banco de Dados → Login Server → Game Server
+```
+
+## 🖥️ Instalação em VPS Linux
+
+1. Instale Java 25.
+2. Confirme a instalação:
+
+```bash
+java -version
+```
+
+3. Configure o `JAVA_HOME`:
+
+```bash
+export JAVA_HOME=/opt/java/jdk-25
+export PATH="$JAVA_HOME/bin:$PATH"
+```
+
+4. Libere as portas:
+
+```text
+2106/TCP — Login Server
+7777/TCP — Game Server
+```
+
+5. Inicie nesta ordem:
+
+```bash
+cd /pasta-do-servidor/loginserver
+./startLoginServer.sh
+
+cd /pasta-do-servidor/gameserver
+./startGameServer.sh
+```
+
+Na VPS, utilize os scripts `.sh`. O `start_unity.exe` e o painel gráfico são destinados ao Windows.
+
+## 🔧 Estrutura
+
+```text
+RevisaoL2JUNITY/
+├── start_unity.exe       # Painel de administração Windows
+├── java.home.cfg         # Caminho do Java 25
+├── loginserver/          # Servidor de autenticação
+├── gameserver/           # Servidor de jogo
+├── libs/                 # Bibliotecas e JAR principal
+├── sql/                  # Estrutura do banco de dados
+└── COMO-LIGAR-SERVIDOR.txt
+
+patch L2junity V1/        # Patch oficial do cliente
+core/                     # Código-fonte e ferramentas de compilação
+```
+
+## 🛠️ Compilação
+
+Com o JDK 25 configurado:
+
+```bat
+core\tools\apache-ant-1.10.15\bin\ant.bat clean-classes jar
+```
+
+## ⚠️ Solução rápida de problemas
+
+- **Java não encontrado:** confira `panel=` e `server=` em `java.home.cfg`.
+- **Versão incompatível:** instale Java 25 e confirme com `java -version`.
+- **Login não abre:** confirme MySQL ativo e porta `2106` liberada.
+- **Game não abre:** confirme o Login ativo e porta `7777` liberada.
+- **Não aparece no painel:** confira banco de dados, `hexid.txt`, firewall e configuração do IP.
+
+## 📚 Documentação adicional
+
+Consulte também:
+
+- `COMO-LIGAR-SERVIDOR.txt`
+- `LEIA-ME.txt`
+- `MAPA-DESENVOLVIMENTO.txt`
+
+---
+
+<div align="center">
+
+**L2J Unity — aCis 382**
+
+Desenvolvido por **@Dev ⩿ A.L.N/⪀**
+
+</div>
