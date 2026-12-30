@@ -12,11 +12,11 @@ Servidor privado completo com painel gráfico L2J Unity, Login Server, Game Serv
 
 | Pacote | Conteúdo | Download direto |
 |---|---|---|
-| **L2J Unity — Revisão** | Painel, servidor, bibliotecas e SQL | [Baixar Revisão](https://github.com/ALN2025/Projeto_L2Junity/releases/latest/download/RevisaoL2JUNITY.zip) |
-| **Patch L2J Unity** | Arquivos oficiais do patch para o cliente | [Baixar Patch](https://github.com/ALN2025/Projeto_L2Junity/releases/latest/download/Patch-L2JUnity-V1.zip) |
-| **Navicat** | Ferramenta opcional para gerenciar o MySQL | [Baixar Navicat](https://github.com/ALN2025/Projeto_L2Junity/releases/latest/download/navicate.zip) |
-| **MySQL 5.5.21 — Windows** | Banco de dados recomendado | [Baixar MySQL](https://github.com/ALN2025/Projeto_L2Junity/releases/latest/download/mysql-5.5.21-win64.zip) |
-| **Java 25 — Windows** | Runtime necessário para iniciar o projeto | [Baixar Eclipse Temurin JDK 25](https://adoptium.net/temurin/releases/?version=25&os=windows&architecture=x64&package=jdk) |
+| **L2J Unity — Revisão** | Painel, servidor, bibliotecas e SQL | [Baixar Revisão](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/RevisaoL2JUNITY.zip) |
+| **Patch L2J Unity** | Arquivos oficiais do patch para o cliente | [Baixar Patch](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/Patch-L2JUnity-V1.zip) |
+| **Navicat** | Ferramenta opcional para gerenciar o MySQL | [Baixar Navicat](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/navicate.rar) |
+| **MySQL 5.5.21 — Windows** | Banco de dados recomendado | [Baixar MySQL](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/mysql-5.5.21-winx64.zip) |
+| **WinRAR — 64 bits** | Descompactador para `.rar` e `.zip` | [Baixar WinRAR](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/winrar-x64-601br.exe) |
 
 Você também pode abrir a [página completa da release](https://github.com/ALN2025/Projeto_L2Junity/releases/latest) e baixar qualquer arquivo manualmente em **Assets**.
 
@@ -25,17 +25,19 @@ Você também pode abrir a [página completa da release](https://github.com/ALN2
 ## 🚀 Instalação rápida no Windows
 
 1. Instale o Java 25 pelo link acima.
-2. Extraia `RevisaoL2JUNITY.zip` em uma pasta sem caracteres especiais.
-3. Abra `RevisaoL2JUNITY\java.home.cfg`.
-4. Configure os caminhos:
+2. Instale o WinRAR pelo link acima para descompactar os arquivos `.rar` e `.zip`.
+3. Extraia `RevisaoL2JUNITY.zip` em uma pasta sem caracteres especiais.
+4. Extraia `navicate.rar` caso queira utilizar o Navicat para administrar o banco.
+5. Abra `RevisaoL2JUNITY\java.home.cfg`.
+6. Configure os caminhos:
 
 ```ini
 panel=C:/Program Files/Eclipse Adoptium/jdk-25.0.5.10002-hotspot
 server=C:/Program Files/Eclipse Adoptium/jdk-25.0.5.10002-hotspot
 ```
 
-5. Abra `RevisaoL2JUNITY\start_unity.exe`.
-6. Clique em **LOGIN** e depois em **GAME**.
+7. Abra `RevisaoL2JUNITY\start_unity.exe`.
+8. Clique em **LOGIN** e depois em **GAME**.
 
 ## ▶️ Ligação pelo `.bat`
 
