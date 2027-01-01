@@ -133,8 +133,6 @@ Consulte também:
 - `TUTORIAL-VPS-ACESSO-PLAYERS.txt` — configuração de VPS Windows, DDNS,
   firewall, cliente e diagnóstico de conexão dos jogadores.
 - `COMO-LIGAR-SERVIDOR.txt`
-- `LEIA-ME.txt`
-- `MAPA-DESENVOLVIMENTO.txt`
 
 ---
 
