@@ -19,6 +19,7 @@ Servidor privado completo com painel gráfico L2J Unity, Login Server, Game Serv
 | **WinRAR — 64 bits** | Descompactador para `.rar` e `.zip` | [Baixar WinRAR](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/winrar-x64-601br.exe) |
 | **Eclipse Temurin JDK 25 — Windows** | Java 25 necessário para o painel, Login Server e Game Server | [Baixar JDK 25](https://adoptium.net/temurin/releases/?version=25&os=windows&architecture=x64&package=jdk) |
 | **L2.FileEdit** | Editor de arquivos `.txt`, `.xml`, `.ini`, configurações e arquivos do servidor | [Baixar L2.FileEdit](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/L2.FileEdit.rar) |
+| **Tutorial de VPS para administradores** | Configurar DDNS, portas/firewall e acesso dos jogadores | [Baixar tutorial](https://github.com/ALN2025/Projeto_L2Junity/releases/download/l2junity/TUTORIAL-VPS-ACESSO-PLAYERS.txt) |
 
 Você também pode abrir a [página completa da release](https://github.com/ALN2025/Projeto_L2Junity/releases/latest) e baixar qualquer arquivo manualmente em **Assets**.
 
@@ -133,7 +134,6 @@ Consulte também:
 - `TUTORIAL-VPS-ACESSO-PLAYERS.txt` — configuração de VPS Windows, DDNS,
   firewall, cliente e diagnóstico de conexão dos jogadores.
 - `COMO-LIGAR-SERVIDOR.txt`
-
 ---
 
 <div align="center">
